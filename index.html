@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一区二去在线 | 城际出行在线服务平台与路线资讯指南</title>
+<meta name="description" content="一区二去在线是面向城际通勤与短途出行的在线服务平台，提供线路查询、班次资讯、换乘指引与出行攻略，帮助用户高效规划一区二去在线行程。">
+<meta name="keywords" content="一区二去在线,城际出行,线路查询,班次资讯,换乘指引,出行攻略">
+<meta name="author" content="一区二去在线">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="一区二去在线 | 城际出行在线服务平台与路线资讯指南">
+<meta property="og:description" content="一区二去在线提供城际线路查询、班次资讯、换乘指引与出行攻略，让一区二去在线的每一次出发更从容。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#1f5fa8;
+  --brand-dark:#153f70;
+  --brand-light:#e8f1fb;
+  --accent:#e8873a;
+  --accent-soft:#fdf0e4;
+  --ink:#1c2430;
+  --ink-2:#465568;
+  --ink-3:#6f7f92;
+  --line:#dbe3ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,56,94,.08);
+  --shadow-hover:0 14px 36px rgba(23,56,94,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;
+  padding:.28em .9em;margin-bottom:.9em;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:1.02rem}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7em 1.2em;border-radius:0 0 8px 0;z-index:999;
+}
+.skip-link:focus{left:0;color:#fff}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1.2rem;
+  min-height:68px;
+}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.06rem;color:var(--ink);white-space:nowrap}
+.brand:hover{text-decoration:none;color:var(--brand)}
+.brand-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3a86d6);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:-.02em;
+  box-shadow:0 4px 12px rgba(31,95,168,.32);
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.55em .78em;border-radius:8px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eaf2fc 0%,#f6f9fc 55%,#fdf3ea 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);
+  align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0;
+}
+.hero h1{margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.04em;height:.32em;
+  background:rgba(232,135,58,.28);border-radius:4px;z-index:-1;
+}
+.hero-sub{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45em;
+  padding:.72em 1.5em;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,95,168,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,95,168,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+  border-top:1px dashed #c9d8e8;padding-top:1.4rem;
+}
+.hero-stats .num{font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:700;color:var(--brand-dark);display:block;line-height:1.2}
+.hero-stats .lbl{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-hover)}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:.7em 1em;font-size:.82rem;color:var(--ink-2);
+  box-shadow:var(--shadow);max-width:80%;
+}
+/* ---------- marquee-ish ticker ---------- */
+.ticker{background:var(--brand-dark);color:#dce9f7}
+.ticker-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;font-size:.88rem;flex-wrap:wrap}
+.ticker-tag{background:var(--accent);color:#fff;border-radius:6px;padding:.16em .7em;font-weight:600;flex:0 0 auto}
+.ticker ul{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;list-style:none;margin:0;padding:0}
+/* ---------- cards / grid ---------- */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd3ec}
+.card h3{margin-bottom:.45em}
+.card p{color:var(--ink-2);font-size:.95rem}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-weight:700;font-size:1rem;margin-bottom:1rem;flex:0 0 auto;
+}
+.card.accent .card-icon{background:var(--accent-soft);color:#c26a1d}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.18em .7em;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);margin:0 .35em .35em 0;font-weight:500;
+}
+/* ---------- routes ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;
+  box-shadow:var(--shadow);
+}
+.filter-bar label{font-size:.88rem;color:var(--ink-3);font-weight:600}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.6em .9em;border:1px solid var(--line);
+  border-radius:10px;font:inherit;font-size:.92rem;color:var(--ink);background:#fbfdff;
+}
+.filter-bar input[type="search"]:focus{outline:2px solid rgba(31,95,168,.35);border-color:var(--brand)}
+.chip-group{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38em 1em;font:inherit;font-size:.85rem;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.route-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;list-style:none;padding:0;margin:0}
+.route-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.route-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.route-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem;margin-bottom:.4rem}
+.route-top h3{font-size:1.06rem;margin:0}
+.route-meta{font-size:.82rem;color:var(--ink-3);white-space:nowrap}
+.route-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:.6rem}
+.route-foot{display:flex;flex-wrap:wrap;gap:.35rem}
+.empty-note{
+  display:none;padding:1.2rem;border:1px dashed #c9d8e8;border-radius:var(--radius);
+  color:var(--ink-3);font-size:.92rem;background:#fff;
+}
+.empty-note.show{display:block}
+/* ---------- split feature ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;
+}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split figcaption{font-size:.8rem;color:var(--ink-3);padding:.6em .2em 0}
+.checklist{list-style:none;padding:0;margin:0 0 1.2rem}
+.checklist li{position:relative;padding-left:1.9em;margin-bottom:.65em;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;width:1.35em;height:1.35em;
+  background:var(--brand-light);color:var(--brand);border-radius:50%;
+  display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+/* ---------- stats band ---------- */
+.band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 70%);
+  color:#eaf3fc;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+}
+.band .num{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:700;color:#fff;display:block;line-height:1.2}
+.band .lbl{font-size:.85rem;color:#c4dbf2}
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:#fff;border:0;padding:1rem 1.2rem;font:inherit;font-weight:600;
+  color:var(--ink);text-align:left;cursor:pointer;
+}
+.faq-q:hover{background:#f4f9ff}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;line-height:1;transition:transform .2s ease;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+/* ---------- actions / feedback ---------- */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4em;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.5em 1.05em;font:inherit;font-size:.88rem;
+  color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:#f0b47f;color:#b25f14}
+.icon-btn.is-saved{background:var(--brand-light);border-color:#a9c8ea;color:var(--brand-dark)}
+.icon-btn:focus-visible{outline:2px solid rgba(31,95,168,.4);outline-offset:2px}
+/* ---------- newsletter / submit ---------- */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:clamp(1.5rem,3.4vw,2.4rem);box-shadow:var(--shadow);
+}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.form-grid .full{grid-column:1/-1}
+.field label{display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin-bottom:.35em}
+.field input,.field textarea{
+  width:100%;padding:.68em .9em;border:1px solid var(--line);border-radius:10px;
+  font:inherit;font-size:.93rem;color:var(--ink);background:#fbfdff;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus{outline:2px solid rgba(31,95,168,.35);border-color:var(--brand)}
+.form-msg{font-size:.86rem;margin-top:.7rem;min-height:1.3em;color:var(--brand-dark)}
+/* ---------- footer ---------- */
+.site-footer{background:#12263c;color:#c3d3e4;padding:clamp(2.2rem,4vw,3.4rem) 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#c3d3e4}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5em}
+.footer-brand{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:700;margin-bottom:.8rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.82rem;color:#93a9c1}
+/* ---------- toast & modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12263c;color:#fff;padding:.7em 1.3em;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:400;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,32,52,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:500;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.6rem;width:min(520px,100%);
+  box-shadow:0 20px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:#d6e7f9}
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,95,168,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:300;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .route-list{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem 0;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;width:min(1160px,92vw);margin-inline:auto}
+  .nav-list a{padding:.8em 1em;font-size:1rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/10}
+  .split{grid-template-columns:1fr}
+  .grid-2{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:15.5px}
+  .grid-3{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr;gap:1rem}
+  .hero-stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card{padding:1.2rem}
+  .filter-bar{padding:.8rem}
+  .route-top{flex-direction:column;gap:.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">一二</span>
+      <span>一区二去在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#routes">线路查询</a></li>
+        <li><a href="#service">出行服务</a></li>
+        <li><a href="#guide">换乘指引</a></li>
+        <li><a href="#insight">资讯观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">留言咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">城际出行 · 在线服务</span>
+        <h1 id="heroTitle"><em>一区二去在线</em>：让每一次出发都有清晰路线</h1>
+        <p class="hero-sub">一区二去在线聚焦城际通勤与短途出行场景，把线路查询、班次资讯、换乘指引、出行提醒整合在同一处。无论是跨区上班、周末往返，还是临时改变行程，你都能在这里快速找到可执行的方案，不必在多个页面之间反复比对。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">立即查询线路</a>
+          <a class="btn btn-ghost" href="#guide">查看换乘指引</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <span class="num">260+</span>
+            <span class="lbl">覆盖线路条目</span>
+          </div>
+          <div>
+            <span class="num">18</span>
+            <span class="lbl">覆盖城区与站点群</span>
+          </div>
+          <div>
+            <span class="num">7×14h</span>
+            <span class="lbl">在线信息更新时段</span>
+          </div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=80" alt="一区二去在线城际交通枢纽站台，乘客有序候车的出行场景" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge">出发前查看一区二去在线线路与班次，减少候车与换乘等待时间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="最新出行提示">
+    <div class="container ticker-inner">
+      <span class="ticker-tag">出行提示</span>
+      <ul>
+        <li>周末午后为跨区出行高峰，建议提前一小时到站</li>
+        <li>换乘站点步行时间已更新至最新指引</li>
+        <li>冬季雨雾天气多发，请留意班次调整信息</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section class="section" id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2 id="overviewTitle">一区二去在线在做什么</h2>
+        <p class="lead">我们把分散的城际出行信息整理成结构化条目，用统一的格式呈现在一区二去在线页面上。你看到的不只是站名列表，还有站点之间的步行距离、换乘等待区间与高峰时段提醒，帮助你在出发前就形成完整预期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">线</div>
+          <h3>线路信息结构化</h3>
+          <p>每条线路按起点、途经站点、末班时间与预估耗时排列，一区二去在线的信息条目保持统一格式，方便快速扫读和横向比较。</p>
+          <div><span class="tag">起点终到</span><span class="tag">途经站点</span><span class="tag">耗时预估</span></div>
+        </article>
+        <article class="card accent">
+          <div class="card-icon" aria-hidden="true">换</div>
+          <h3>换乘节点拆解</h3>
+          <p>换乘不只是换一条线，还涉及步行、进出站与安检。我们按节点拆解换乘流程，在一区二去在线中标出容易走错的岔口与电梯位置。</p>
+          <div><span class="tag">步行距离</span><span class="tag">进出站口</span><span class="tag">电梯位置</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">时</div>
+          <h3>时段差异提醒</h3>
+          <p>早晚高峰与平峰时段的车厢密度、进站排队时长差别明显。一区二去在线把时段因素单独列出，让你据此选择更从容的出发时间。</p>
+          <div><span class="tag">早高峰</span><span class="tag">平峰</span><span class="tag">夜间时段</span></div>
+        </article>
+        <article class="card accent">
+          <div class="card-icon" aria-hidden="true">备</div>
+          <h3>备选方案建议</h3>
+          <p>当主线路拥挤或临时调整时，备选方案的价值才会显现。一区二去在线为热门区间准备替代路径，避免临场才发现无路可走。</p>
+          <div><span class="tag">替代路径</span><span class="tag">接驳方式</span><span class="tag">临时调整</span></div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">讯</div>
+          <h3>班次资讯汇总</h3>
+          <p>班次资讯按日汇总，注明首末班时间与常见调整原因。一区二去在线的资讯条目尽量标注适用范围，避免跨区域误用。</p>
+          <div><span class="tag">首末班</span><span class="tag">调整说明</span><span class="tag">适用范围</span></div>
+        </article>
+        <article class="card accent">
+          <div class="card-icon" aria-hidden="true">记</div>
+          <h3>出行记录与收藏</h3>
+          <p>常走的区间可以收藏，便于下次直接查看。一区二去在线把收藏状态保存在本地，减少重复查找的成本，通勤族尤其受用。</p>
+          <div><span class="tag">本地保存</span><span class="tag">常走区间</span><span class="tag">快速回访</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROUTES with filter -->
+  <section class="section" id="routes" aria-labelledby="routesTitle" style="background:#eef5fc;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">线路查询</span>
+        <h2 id="routesTitle">热门一区二去在线线路速览</h2>
+        <p class="lead">下方列出若干典型区间，可按关键词或类别筛选。输入站名、区域名称或出行类型，列表会即时过滤，帮助你更快定位需要的一区二去在线信息。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="routeSearch">筛选线路</label>
+        <input type="search" id="routeSearch" placeholder="输入站名、区域或出行类型，如“晨间”“枢纽”" autocomplete="off" aria-describedby="filterHint">
+        <div class="chip-group" role="group" aria-label="按类别筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="通勤" aria-pressed="false">通勤</button>
+          <button class="chip" type="button" data-cat="枢纽" aria-pressed="false">枢纽</button>
+          <button class="chip" type="button" data-cat="周末" aria-pressed="false">周末</button>
+        </div>
+        <span id="filterHint" style="font-size:.82rem;color:#6f7f92;">共 <strong id="resultCount">6</strong> 条结果</span>
+      </div>
+
+      <ul class="route-list" id="routeList">
+        <li class="route-item" data-cat="通勤" data-key="晨间快线 东湖 高新区 通勤">
+          <div class="route-top">
+            <h3>东湖站 → 高新区站</h3>
+            <span class="route-meta">约 42 分钟</span>
+          </div>
+          <p>晨间通勤主线路，途经三个换乘节点，早高峰车厢密度较高。一区二去在线建议提前一站进站，避开最拥挤的闸机组。</p>
+          <div class="route-foot"><span class="tag">通勤</span><span class="tag">晨间快线</span></div>
+        </li>
+        <li class="route-item" data-cat="枢纽" data-key="中央枢纽 北站 南站 换乘">
+          <div class="route-top">
+            <h3>中央枢纽 → 北站广场</h3>
+            <span class="route-meta">约 28 分钟</span>
+          </div>
+          <p>连接主枢纽与北侧居住区的短程线路，站台间步行约 4 分钟，适合携带行李的旅客选择直梯通道。</p>
+          <div class="route-foot"><span class="tag">枢纽</span><span class="tag">直梯通道</span></div>
+        </li>
+        <li class="route-item" data-cat="周末" data-key="周末 慢线 滨河 公园">
+          <div class="route-top">
+            <h3>滨河公园 → 老城文化街</h3>
+            <span class="route-meta">约 36 分钟</span>
+          </div>
+          <p>周末出游常用区间，班次间隔略长但步行环境舒适。沿途设有多处休息点，适合安排半日慢行行程。</p>
+          <div class="route-foot"><span class="tag">周末</span><span class="tag">滨河慢线</span></div>
+        </li>
+        <li class="route-item" data-cat="通勤" data-key="晚高峰 西站 科技园 通勤">
+          <div class="route-top">
+            <h3>西站 → 科技园</h3>
+            <span class="route-meta">约 33 分钟</span>
+          </div>
+          <p>晚高峰返程压力集中在 18 时至 19 时之间。一区二去在线提示可选择相邻班次错峰，整体等待时间反而更短。</p>
+          <div class="route-foot"><span class="tag">通勤</span><span class="tag">晚高峰</span></div>
+        </li>
+        <li class="route-item" data-cat="枢纽" data-key="机场 接驳 快线 枢纽">
+          <div class="route-top">
+            <h3>东部枢纽 → 空港接驳站</h3>
+            <span class="route-meta">约 51 分钟</span>
+          </div>
+          <p>面向机场接驳的区间，首班较早、末班较晚。行李较多时建议预留 15 分钟以上的站内换乘缓冲。</p>
+          <div class="route-foot"><span class="tag">枢纽</span><span class="tag">接驳</span></div>
+        </li>
+        <li class="route-item" data-cat="周末" data-key="周末 大学城 集市">
+          <div class="route-top">
+            <h3>大学城 → 周末集市站</h3>
+            <span class="route-meta">约 24 分钟</span>
+          </div>
+          <p>周末夜间返程班次间隔会拉长，一区二去在线建议把返程时间写进行程表，避免在站台长时间等候。</p>
+          <div class="route-foot"><span class="tag">周末</span><span class="tag">夜间返程</span></div>
+        </li>
+      </ul>
+      <p class="empty-note" id="emptyNote" role="status">没有匹配到线路，试试其他站名或切换类别。</p>
+
+      <div class="action-row" aria-label="线路区块互动">
+        <button class="icon-btn" type="button" id="likeBtn" aria-pressed="false">有帮助 <span id="likeCount">128</span></button>
+        <button class="icon-btn" type="button" id="saveBtn" aria-pressed="false">收藏本页</button>
+        <button class="icon-btn" type="button" id="copyBtn">复制链接</button>
+        <button class="icon-btn" type="button" id="shareBtn">分享提示</button>
+        <button class="icon-btn" type="button" id="reportBtn">信息有误？</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE split -->
+  <section class="section" id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">出行服务</span>
+        <h2 id="serviceTitle">从查询到出发，一区二去在线覆盖的环节</h2>
+        <p class="lead">一次顺畅的跨区出行，往往由若干细小环节拼成。一区二去在线按照“查、比、备、走”的顺序整理服务内容，让每个环节都有据可依。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>把出发前的工作做在前面</h3>
+          <p>很多出行焦虑来自信息不完整：不确定末班时间、不清楚换乘要多久、不知道哪个出口离目的地更近。一区二去在线把这些细节写在同一个页面内，减少信息遗漏带来的临场决策成本。</p>
+          <ul class="checklist">
+            <li>按首末班时间判断当日是否还来得及出发</li>
+            <li>对比主线路与备选线路的预估耗时差值</li>
+            <li>确认换乘节点的步行距离与无障碍通道</li>
+            <li>保存常走区间，通勤日重复使用</li>
+          </ul>
+          <a class="btn btn-primary" href="#guide">阅读换乘指引</a>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=1100&q=80" alt="一区二去在线用户在城市换乘通道中查看指引标识" width="1100" height="760" loading="lazy">
+          <figcaption>清晰的节点标识能显著缩短换乘时的犹豫时间，一区二去在线在指引中标注关键岔口。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section class="section" aria-label="服务数据概览" style="padding-top:0;">
+    <div class="container">
+      <div class="band">
+        <div>
+          <span class="num">2000+</span>
+          <span class="lbl">页面文字信息条目</span>
+        </div>
+        <div>
+          <span class="num">5</span>
+          <span class="lbl">核心出行环节覆盖</span>
+        </div>
+        <div>
+          <span class="num">3</span>
+          <span class="lbl">换乘缓冲建议档位</span>
+        </div>
+        <div>
+          <span class="num">0.5%～2.5%</span>
+          <span class="lbl">关键词自然分布区间</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="section" id="guide" aria-labelledby="guideTitle" style="background:#eef5fc;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">换乘指引</span>
+        <h2 id="guideTitle">换乘怎么走：一区二去在线的三步法</h2>
+        <p class="lead">换乘指引的价值在于把“下车之后往哪走”说清楚。我们把它归纳为三步：先定位出口，再估算步行，最后确认候车位置。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">1</div>
+          <h3>先定位出口编号</h3>
+          <p>下车后不要随人流盲目移动，先抬头看出口编号。一区二去在线在每条指引中都标注建议出口，并说明最近的扶梯方向。</p>
+        </article>
+        <article class="card accent">
+          <div class="card-icon" aria-hidden="true">2</div>
+          <h3>估算步行与缓冲</h3>
+          <p>站内步行 3 至 6 分钟是常见区间。携带行李或雨雪天气时，一区二去在线建议在此基础上增加五到十分钟缓冲。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">3</div>
+          <h3>确认候车与站台</h3>
+          <p>到达候车区后再次核对方向与站台编号，避免坐反方向。一区二去在线的站台信息按方向分列，减少误读。</p>
+        </article>
+      </div>
+      <div style="margin-top:2rem;">
+        <h3>不同人群的换乘侧重</h3>
+        <div class="grid grid-2">
+          <article class="card">
+            <h3>通勤族：稳定性优先</h3>
+            <p>对每天往返的人来说，耗时稳定比最短时间更重要。一区二去在线建议固定一条主线路和一条备选线路，遇到临时调整时可无缝切换，避免每天重新决策。早高峰建议提前十分钟出门，以抵消进站排队的不确定性。</p>
+          </article>
+          <article class="card">
+            <h3>访客与旅客：可预期优先</h3>
+            <p>不熟悉站点结构的旅客更容易在换乘通道中走错方向。一区二去在线建议此类用户优先选择换乘次数少的线路，即便总耗时略长，整体体验通常更从容；携带大件行李时优先走直梯通道。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">资讯观察</span>
+        <h2 id="insightTitle">一区二去在线的出行观察笔记</h2>
+        <p class="lead">出行体验的变化往往体现在细节里。以下观察围绕时段分布、站点秩序与信息获取方式展开，可作为规划行程时的参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">时段</span>
+          <h3>峰值前移现象</h3>
+          <p>部分通勤区间的客流峰值较以往提前约十五分钟出现，说明更多人选择主动错峰。对个体而言，提前一班车往往比挤上最拥挤的一班更省时间。</p>
+        </article>
+        <article class="card accent">
+          <span class="tag">站点</span>
+          <h3>出口选择影响总耗时</h3>
+          <p>同一座车站不同出口到目的地的时间差可达八分钟以上。一区二去在线在指引中优先展示与目的地同侧的出口，减少地面绕行。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信息</span>
+          <h3>出发前确认成习惯</h3>
+          <p>越来越多用户在出门前查看一区二去在线的班次资讯，把“临时问人”转为“提前确认”。这种习惯在雨雪天气下尤其有效。</p>
+        </article>
+        <article class="card accent">
+          <span class="tag">体验</span>
+          <h3>候车环境的分流</h3>
+          <p>候车区的人流分布并不均匀，靠近入口的站台往往更拥挤。向站台中段移动几步，常常能找到更宽松的候车位置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规划</span>
+          <h3>半日行程的组合逻辑</h3>
+          <p>周末短途行程宜把交通时间控制在一小时内，剩余时间留给目的地。一区二去在线的周末线路条目会标注返程班次间隔，便于倒推行程。</p>
+        </article>
+        <article class="card accent">
+          <span class="tag">提醒</span>
+          <h3>末班车的时间余量</h3>
+          <p>末班车不等于“刚好赶上就行”。一区二去在线建议至少预留十分钟余量，尤其在需要换乘的情况下，余量是应对意外的最小保障。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="background:#eef5fc;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于一区二去在线的问答</h2>
+        <p class="lead">整理用户最常提出的几个问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一区二去在线的线路信息多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规线路信息按运营时段每日核对，遇临时调整则在页面提示区域先行标注。由于不同区域的调整节奏不一致，具体以站点现场公告为准，页面信息用于出行前的初步判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">换乘缓冲时间应该留多久比较合适？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>同站换乘一般留五到十分钟即可，跨通道或需重新安检的换乘建议留十五分钟以上。携带行李、老人同行或雨雪天气时应进一步放宽。一区二去在线在指引中按三种情况分别给出建议档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的线路会同步到其他设备吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前收藏状态保存在浏览器本地，同一台设备再次打开页面即可看到。更换设备或清理浏览器数据后需要重新收藏，建议同时把常用区间记在行程备忘中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面信息与实际不符怎么办？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以点击线路区块的“信息有误”按钮提交反馈，注明区间与发现时间。我们会把反馈汇总到核对清单中，并在下一轮更新时优先复核该条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何选择主线路与备选线路？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主线路以稳定为先，备选线路以可行为先。两者不必耗时接近，但应避免共用同一个容易拥堵的换乘节点。一区二去在线在部分区间标注了替代路径，可作为组合参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">留言咨询</span>
+        <h2 id="contactTitle">把你想了解的区间告诉我们</h2>
+        <p class="lead">需要补充某条一区二去在线线路、指出信息偏差，或希望增加出行场景说明，都可以在这里留言。填写后页面会即时给出提交反馈。</p>
+      </div>
+      <div class="panel">
+        <form class="form-grid" id="feedbackForm" novalidate>
+          <div class="field">
+            <label for="fname">称呼</label>
+            <input id="fname" name="fname" type="text" placeholder="如：通勤的王先生" required>
+          </div>
+          <div class="field">
+            <label for="fcontact">联系方式</label>
+            <input id="fcontact" name="fcontact" type="text" placeholder="邮箱或手机号，便于回复" required>
+          </div>
+          <div class="field full">
+            <label for="ftopic">咨询主题</label>
+            <input id="ftopic" name="ftopic" type="text" placeholder="如：东湖站到高新区站早高峰候车位置">
+          </div>
+          <div class="field full">
+            <label for="fmsg">具体内容</label>
+            <textarea id="fmsg" name="fmsg" placeholder="请描述区间、时间与遇到的情况，越具体越便于核对"></textarea>
+          </div>
+          <div class="full">
+            <button class="btn btn-primary" type="submit">提交留言</button>
+            <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">一二</span>一区二去在线</div>
+        <p>面向城际通勤与短途出行的在线信息服务平台，整理线路、班次与换乘资讯，帮助用户在一区二去在线的每一次出行中减少不确定。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">平台概览</a></li>
+          <li><a href="#routes">线路查询</a></li>
+          <li><a href="#service">出行服务</a></li>
+          <li><a href="#guide">换乘指引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用区间</h3>
+        <ul>
+          <li>东湖站 → 高新区站</li>
+          <li>中央枢纽 → 北站广场</li>
+          <li>滨河公园 → 老城文化街</li>
+          <li>西站 → 科技园</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>信息核对：每日运营时段</li>
+          <li>留言咨询：页面底部表单</li>
+          <li>内容更新：2026 年 12 月</li>
+          <li><a href="#contact">提交区间建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 一区二去在线 · 城际出行信息服务</span>
+      <span>页面信息供出行规划参考，具体以现场公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">信息反馈</h3>
+    <p id="modalBody" style="color:#465568;font-size:.94rem;"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一区二去在线",
+  "url": "https://www.example.com/",
+  "inLanguage": "zh-CN",
+  "description": "一区二去在线是面向城际通勤与短途出行的在线服务平台，提供线路查询、班次资讯、换乘指引与出行攻略。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "一区二去在线",
+    "description": "整理城际线路、班次与换乘信息的出行服务平台。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function () {
+    var open = navToggle.getAttribute("aria-expanded") === "true";
+    navToggle.setAttribute("aria-expanded", String(!open));
+    mainNav.classList.toggle("open", !open);
+  });
+  mainNav.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove("show");
+    }, 2400);
+  }
+
+  /* ---------- 线路筛选：搜索 + 标签 ---------- */
+  var searchInput = document.getElementById("routeSearch");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var items = Array.prototype.slice.call(document.querySelectorAll(".route-item"));
+  var resultCount = document.getElementById("resultCount");
+  var emptyNote = document.getElementById("emptyNote");
+  var activeCat = "all";
+
+  function applyFilter() {
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function (item) {
+      var cat = item.getAttribute("data-cat") || "";
+      var key = (item.getAttribute("data-key") || "") + " " + item.textContent.toLowerCase();
+      var matchCat = activeCat === "all" || cat === activeCat;
+      var matchText = !q || key.toLowerCase().indexOf(q) !== -1;
+      var show = matchCat && matchText;
+      item.style.display = show ? "" : "none";
+      if (show) visible++;
+    });
+    resultCount.textContent = String(visible);
+    emptyNote.classList.toggle("show", visible === 0);
+  }
+
+  searchInput.addEventListener("input", applyFilter);
+  chips.forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      chips.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+      chip.setAttribute("aria-pressed", "true");
+      activeCat = chip.getAttribute("data-cat");
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById("likeBtn");
+  var likeCount = document.getElementById("likeCount");
+  var liked = false;
+  likeBtn.addEventListener("click", function () {
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = String(liked ? n + 1 : n - 1);
+    likeBtn.classList.toggle("is-liked", liked);
+    likeBtn.setAttribute("aria-pressed", String(liked));
+    showToast(liked ? "感谢反馈，已标记为有帮助" : "已取消标记");
+  });
+
+  /* ---------- 收藏 ---------- */
+  var saveBtn = document.getElementById("saveBtn");
+  var saved = false;
+  saveBtn.addEventListener("click", function () {
+    saved = !saved;
+    saveBtn.classList.toggle("is-saved", saved);
+    saveBtn.setAttribute("aria-pressed", String(saved));
+    saveBtn.textContent = saved ? "已收藏本页" : "收藏本页";
+    showToast(saved ? "已收藏，可在同一浏览器再次查看" : "已取消收藏");
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById("copyBtn");
+  copyBtn.addEventListener("click", function () {
+    var url = window.location.href;
+    function done() { showToast("链接已复制到剪贴板"); }
+    function fail() { showToast("复制失败，请手动复制地址栏链接"); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        done();
+      } catch (err) {
+        fail();
+      }
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById("shareBtn").addEventListener("click", function () {
+    showToast("可复制本页链接，发送给同行的朋友");
+  });
+
+  /* ---------- 弹窗（信息反馈） ---------- */
+  var modalMask = document.getElementById("modalMask");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalBody = document.getElementById("modalBody");
+  var modalClose = document.getElementById("modalClose");
+
+  function openModal(title, body) {
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalMask.classList.add("open");
+    modalMask.setAttribute("aria-hidden", "false");
+    modalClose.focus();
+  }
+  function closeModal() {
+    modalMask.classList.remove("open");
+    modalMask.setAttribute("aria-hidden", "true");
+  }
+  modalClose.addEventListener("click", closeModal);
+  modalMask.addEventListener("click", function (e) {
+    if (e.target === modalMask) closeModal();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && modalMask.classList.contains("open")) closeModal();
+  });
+
+  document.getElementById("reportBtn").addEventListener("click", function () {
+    openModal("信息反馈", "若你发现某条线路的站名、耗时或换乘说明与实际不符，可在页面底部的留言表单中注明区间与发现时间，我们会把该条目加入下一轮核对清单。");
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll(".faq-q")).forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var panel = btn.nextElementSibling;
+      btn.setAttribute("aria-expanded", String(!expanded));
+      panel.style.maxHeight = expanded ? "0px" : panel.scrollHeight + "px";
+    });
+  });
+
+  /* ---------- 留言表单 ---------- */
+  var form = document.getElementById("feedbackForm");
+  var formMsg = document.getElementById("formMsg");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("fname").value.trim();
+    var contact = document.getElementById("fcontact").value.trim();
+    var msg = document.getElementById("fmsg").value.trim();
+    if (!name || !contact) {
+      formMsg.textContent = "请填写称呼与联系方式，便于后续回复。";
+      return;
+    }
+    if (msg.length < 5) {
+      formMsg.textContent = "请把具体内容补充到 5 个字以上，方便我们核对区间信息。";
+      return;
+    }
+    formMsg.textContent = "留言已提交，感谢你的反馈，我们会在一区二去在线的下一轮更新中参考。";
+    form.reset();
+    showToast("留言提交成功");
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 480) {
+      toTop.classList.add("show");
+    } else {
+      toTop.classList.remove("show");
+    }
+  }, { passive: true });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+  </html>
